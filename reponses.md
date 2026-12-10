@@ -14,3 +14,26 @@ s- (début) pour les classes qui définissent margin-leftou padding-leften LTR, 
 e- (fin) pour les classes qui définissent margin-rightou padding-righten LTR, margin-leftou padding-leften RTL
 x- pour les classes qui définissent à la fois *-leftet*-right
 y- pour les classes qui définissent à la fois *-topet*-bottom
+QE:
+la valeur de data-bs-target doit correspondre a l'identifiant id de la liste
+la classe show apparait quand la liste est ouverte
+Le design reste fonctionnel grâce au CSS Bootstrap.
+La croix ne fonctionne plus./Le bouton ne peut plus afficher ou cacher la liste.Conclusion : JavaScript Bootstrap est nécessaire pour l'interactivité.
+aria-label : donne un nom compréhensible aux lecteurs d'écran./aria-expanded : indique si la liste est ouverte (true) ou fermée (false).
+<table border="3" width="60%" height="60%">
+        <tr bgcolor=blue">
+            <th>Critère</th> <th>CDN</th> <th>LOCAL</th>
+        </tr>
+        <tr>
+            <td>Fonctionne sans Internet</td> <td>non</td> <td>oui</td> 
+        </tr>
+        <tr>
+            <td>Taille du projet</td> <td>0</td> <td>1</td> 
+        </tr>
+        <tr>
+            <td>Mise à jour de Bootstrap</td> <td>oui</td> <td>non</td> 
+        </tr>
+        <tr>
+            <td>Cas où je le choisirais</td> <td>avec internet</td> <td>sans internet</td> 
+        </tr>
+    </table>
